@@ -1,0 +1,1 @@
+print (int(input ('qual é a sua idade? ')))
